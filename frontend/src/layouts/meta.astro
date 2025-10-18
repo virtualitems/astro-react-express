@@ -1,0 +1,23 @@
+---
+import '../stylesheets/global.css';
+
+interface Props {
+  title?: string;
+}
+
+const { props } = Astro;
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{props.title}</title>
+    <slot name="links" />
+  </head>
+  <body>
+    <slot />
+    <slot name="scripts" />
+  </body>
+</html>

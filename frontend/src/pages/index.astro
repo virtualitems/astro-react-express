@@ -1,0 +1,15 @@
+---
+import Meta from '../layouts/meta.astro';
+
+import App from '../components/App.jsx';
+---
+
+<Meta title="React in Astro">
+	<App client:only="react" />
+</Meta>
+
+<Fragment slot="links">
+</Fragment>
+
+<Fragment slot="scripts">
+</Fragment>
