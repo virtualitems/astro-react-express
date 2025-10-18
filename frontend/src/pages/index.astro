@@ -6,10 +6,14 @@ import App from '../components/App.jsx';
 
 <Meta title="React in Astro">
 	<App client:only="react" />
+
+	<Fragment slot="scripts">
+		<script is:inline>
+			console.log('Astro with React is working!');
+		</script>
+	</Fragment>
+
+	<Fragment slot="links">
+		<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+	</Fragment>
 </Meta>
-
-<Fragment slot="links">
-</Fragment>
-
-<Fragment slot="scripts">
-</Fragment>
